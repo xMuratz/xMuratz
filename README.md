@@ -44,7 +44,7 @@
 
 ### 📫 Connect With Me
 <p align="center">
-  <a href="https://linkedin.com/in/senin-linkedin-linkin" target="_blank">
+  <a href="https://linkedin.com/in/murat-k-0a050b39b" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:muratkarakoca05@gmail.com">
