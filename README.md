@@ -16,4 +16,4 @@
 ### 📌 Featured Projects
 * 🚀 **[DietVo](https://dietvo.com)** ([TR](https://dietvo.com.tr)): Bilingual (EN/TR) AI-powered fitness, nutrition & workout platform — 43 dual-language pages, 1,000+ recipes, 16 workout programs, 12 calculators, admin dashboard, and live analytics (`JavaScript, Node.js, Cloudflare Pages Functions, Supabase Auth/Postgres RLS, Gemini API`).
 * 🖥️ **Asset Management & Tracking System**: Desktop database application (`C#, PHP, MySQL`).
-* 📱 **DietVo Mobile (formerly Diyet Asistanım)**: Android diet & tracking application (`Kotlin`).
+* 📱 **DietVo Mobile** : Android diet & tracking application (`Kotlin`).
